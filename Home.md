@@ -1,1 +1,2 @@
-Welcome to the Network-protocol-for-remote-backup wiki!
+Navigation
+1. Latency problem
